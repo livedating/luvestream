@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#07040d"/>
+      <stop offset="100%" stop-color="#150a26"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="20%" cy="20%" r="60%">
+      <stop offset="0%" stop-color="#9b4bff" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#9b4bff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="85%" cy="15%" r="55%">
+      <stop offset="0%" stop-color="#ff3fa4" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#ff3fa4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9b4bff"/>
+      <stop offset="55%" stop-color="#ff3fa4"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#glow1)"/>
+  <rect width="1200" height="630" fill="url(#glow2)"/>
+  <rect x="90" y="90" width="56" height="56" rx="16" fill="url(#brand)"/>
+  <rect x="105" y="105" width="26" height="26" rx="7" fill="#07040d"/>
+  <text x="90" y="280" font-family="Arial, sans-serif" font-size="72" font-weight="800" fill="#f5f2ff">Someone is</text>
+  <text x="90" y="360" font-family="Arial, sans-serif" font-size="72" font-weight="800" fill="url(#brand)">live for you</text>
+  <text x="90" y="420" font-family="Arial, sans-serif" font-size="26" fill="#b6a9d6">Watch. Chat. Meet — right now.</text>
+</svg>
